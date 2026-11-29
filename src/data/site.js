@@ -7,7 +7,7 @@ export const me = {
   email: 'duvindu.a.adithya@gmail.com',
   headline: 'Building reliable software, one project at a time.',
   status: 'Available for internships',
-  photo: 'src/me/Me.jpg', // your photo, e.g. '/me.jpg' (put the file in the public/ folder). Leave empty to show initials.
+  photo: '/Me.jpg', // your photo, e.g. '/me.jpg' (put the file in the public/ folder). Leave empty to show initials.
   bio: 'Software Engineering undergraduate building full-stack and mobile apps with the MERN stack, React Native and Spring Boot. Currently exploring AI/ML development.',
   cv: '/cv.pdf', // put your CV in the public/ folder as cv.pdf
   cvThumb: '/cv-preview.png', // optional preview image of page 1, e.g. '/cv-preview.png'
