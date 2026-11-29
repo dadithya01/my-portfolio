@@ -12,11 +12,11 @@ export const me = {
   cv: '/cv.pdf', // put your CV in the public/ folder as cv.pdf
   cvThumb: '/cv-preview.png', // optional preview image of page 1, e.g. '/cv-preview.png'
   whatsapp: ' https://wa.me/94702781144', // link to WhatsApp chat, e.g. 'https://wa.me/1234567890'
-  links: [['GitHub', GITHUB], ['LinkedIn', 'www.linkedin.com/in/duvindu-adithya-1a271a442']],
+  links: [['GitHub', GITHUB], ['LinkedIn', 'https://www.linkedin.com/in/duvindu-adithya-1a271a442/']],
 }
 /* Contact form: create a free form at https://formspree.io, then paste its URL here.
    Until you do, the form falls back to opening your email app with the message filled in. */
-export const FORM_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID'
+export const FORM_ENDPOINT = 'https://formspree.io/f/xaeozzov'
 
 export const stack = [
   ['React', 'react'], ['Node.js', 'nodejs'], ['Java', 'java'], ['Spring Boot', 'spring'], ['TypeScript', 'typescript'], ['Python', 'python'],
