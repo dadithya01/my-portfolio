@@ -7,12 +7,12 @@ export const me = {
   email: 'duvindu.a.adithya@gmail.com',
   headline: 'Building reliable software, one project at a time.',
   status: 'Available for internships',
-  photo: '', // your photo, e.g. '/me.jpg' (put the file in the public/ folder). Leave empty to show initials.
+  photo: 'src/me/Me.jpg', // your photo, e.g. '/me.jpg' (put the file in the public/ folder). Leave empty to show initials.
   bio: 'Software Engineering undergraduate building full-stack and mobile apps with the MERN stack, React Native and Spring Boot. Currently exploring AI/ML development.',
   cv: '/cv.pdf', // put your CV in the public/ folder as cv.pdf
   cvThumb: '/cv-preview.png', // optional preview image of page 1, e.g. '/cv-preview.png'
-  whatsapp: '#',
-  links: [['GitHub', GITHUB], ['LinkedIn', '#']],
+  whatsapp: ' https://wa.me/94702781144', // link to WhatsApp chat, e.g. 'https://wa.me/1234567890'
+  links: [['GitHub', GITHUB], ['LinkedIn', 'www.linkedin.com/in/duvindu-adithya-1a271a442']],
 }
 /* Contact form: create a free form at https://formspree.io, then paste its URL here.
    Until you do, the form falls back to opening your email app with the message filled in. */
